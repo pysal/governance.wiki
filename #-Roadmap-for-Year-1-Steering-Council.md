@@ -9,7 +9,7 @@ The steering council will be charged with the following:
 
 See [#6](https://github.com/pysal/governance/issues/6)
 
-## Roadmap for Steering Countil 2022:
+## Roadmap for Steering Council 2022:
 
 [list of goals to accomplish during this period]
 
