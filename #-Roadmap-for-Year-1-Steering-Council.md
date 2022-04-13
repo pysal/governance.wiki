@@ -14,3 +14,15 @@ See [#6](https://github.com/pysal/governance/issues/6)
 [list of goals to accomplish during this period]
 
 - deprecate pysal.geometry
+- standardize gha recipes (ideally find way to reuse across subpackages)
+- formalize conventions (e.g. versioneer) 
+- teaching resources & workshop material library
+  - update "notebooks" directory convention
+  - move notebooks inside `docs`
+  - build `tutorials` and `examples` for each subpackage inside `docs` (ideally following guidelines from (https://documentation.divio.com/#)
+- standardize tooling for changelog
+
+
+
+
+
